@@ -1,6 +1,6 @@
 @import 'reset';
 @import 'mixin';
-@import 'mytime';
+/* @import 'mytime'; */
 @import 'style-visual';
 
 
@@ -11,14 +11,14 @@ img {
 
 body {
     font-family: YakuHanJP, YuGothic, "Yu Gothic Medium", "Yu Gothic", -apple-system, BlinkMacSystemFont, Roboto, "Gill Sans", "Gill Sans MT", "Segoe UI", "Helvetica Neue", HelveticaNeue, Verdana, Meiryo, sans-serif;
-
+}
     header {
         width: 100vw;
         height: 90vh;
         position: relative;
 
         h1 {
-            font-family: "Gill Sans", "Gill Sans MT",'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-family: "Gill Sans", "Gill Sans MT", 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
             width: 500px;
             height: 80px;
             margin: 0 auto;
@@ -107,7 +107,7 @@ body {
             }
         }
 
-        
+
         #ham-btn:hover>span,
         #ham-btn:hover>span::after,
         #ham-btn:hover>span::before {
@@ -190,7 +190,11 @@ body {
                         display: block;
                         width: 100%;
                         height: auto;
-a{color: #111;}
+
+                        a {
+                            color: #111;
+                        }
+
                         .hov-img {
                             max-width: 100%;
                             object-fit: cover;
@@ -225,27 +229,27 @@ a{color: #111;}
             padding-bottom: $unit*15;
             text-align: center;
             position: relative;
-            @include sp{
-              padding-top: 30vw;
-              padding-bottom: 25vw;
+
+            @include sp {
+                padding-top: 30vw;
+                padding-bottom: 25vw;
             }
-              h1{
+
+            h1 {
                 width: 171px;
                 height: 25.5px;
                 mix-blend-mode: difference;
-    text-align: center;
-    margin: 0 auto 80px;
-@include sp{
-    margin: 0 auto 21vw;
-  }
-    @include sp {
-      width: 45vw;
-      height: 6.8vw;
-    }
-    img{
-    color: #111;
-    }
-              }
+                text-align: center;
+                margin: 0 auto 80px;
+                @include sp {
+                    width: 45vw;
+                    height: 6.8vw;
+                    margin: 0 auto 21vw;
+                }
+
+                img {
+                    color: #111;
+                }
             }
         }
     }

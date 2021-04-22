@@ -3,12 +3,79 @@
 
 body{
   font-family: YakuHanJP, YuGothic, "Yu Gothic Medium", "Yu Gothic", -apple-system, BlinkMacSystemFont, Roboto, "Gill Sans", "Gill Sans MT", "Segoe UI", "Helvetica Neue", HelveticaNeue, Verdana, Meiryo, sans-serif;
-
-h1{
+}
+header{   max-width: 1600px;
+  background-color: #fff;
+  margin: 50px auto 0;
+  
+  h1{
     font-size: $unit*12;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
+        //ハンバーガー部分
+        #ham-btn {
+          width: 60px;
+          height: 60px;
+          position: fixed;
+          top: 20px;
+          right: 50px;
+          z-index: 3000;
+
+          @include sp {
+              top: $unit*2;
+              right: $unit*2;
+          }
+
+          span {
+              width: 80%;
+              height: 2px;
+              background-color: #111;
+              display: block;
+              position: absolute;
+              top: 0;
+              bottom: 0;
+              left: 0;
+              right: 0;
+              margin: auto;
+
+              &::after {
+                  display: block;
+                  content: "";
+                  width: 100%;
+                  height: 2px;
+                  background-color: #111;
+                  position: absolute;
+                  top: 30px;
+                  bottom: 0;
+                  left: 0;
+                  right: 0;
+                  margin: auto;
+              }
+
+              &::before {
+                  display: block;
+                  content: "";
+                  width: 100%;
+                  height: 2px;
+                  background-color: #111;
+                  position: absolute;
+                  top: 0;
+                  bottom: 30px;
+                  left: 0;
+                  right: 0;
+                  margin: auto;
+              }
+          }
+      }
+
+
+      #ham-btn:hover>span,
+      #ham-btn:hover>span::after,
+      #ham-btn:hover>span::before {
+          background-color: magenta;
+      }
+}
 .about-wrapper {
   max-width: 1600px;
   background-color: #fff;
@@ -34,13 +101,11 @@ h1{
       text-align: center;
       margin: 0 auto 80px;
 
-      @include sp {
-        margin: 0 auto 21vw;
-      }
 
       @include sp {
         width: 45vw;
         height: 6.8vw;
+        margin: 0 auto 21vw;
       }
 
       img {
@@ -50,4 +115,3 @@ h1{
   }
 }
 
-}
