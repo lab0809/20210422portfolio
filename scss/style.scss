@@ -1,0 +1,251 @@
+@import 'reset';
+@import 'mixin';
+@import 'mytime';
+@import 'style-visual';
+
+
+img {
+    max-width: 100%;
+    vertical-align: bottom;
+}
+
+body {
+    font-family: YakuHanJP, YuGothic, "Yu Gothic Medium", "Yu Gothic", -apple-system, BlinkMacSystemFont, Roboto, "Gill Sans", "Gill Sans MT", "Segoe UI", "Helvetica Neue", HelveticaNeue, Verdana, Meiryo, sans-serif;
+
+    header {
+        width: 100vw;
+        height: 90vh;
+        position: relative;
+
+        h1 {
+            font-family: "Gill Sans", "Gill Sans MT",'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            width: 500px;
+            height: 80px;
+            margin: 0 auto;
+            text-align: center;
+            color: #fff;
+            z-index: -1;
+
+            @include sp {
+                max-width: 100%;
+            }
+
+        }
+
+        .header-copy {
+            max-width: 100%;
+            object-fit: cover;
+            overflow: hidden;
+            color: #fff;
+            z-index: -2;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            margin: auto;
+
+
+            img {
+                z-index: 9999;
+            }
+        }
+
+        //ハンバーガー部分
+        #ham-btn {
+            width: 60px;
+            height: 60px;
+            position: fixed;
+            top: 20px;
+            right: 50px;
+            z-index: 3000;
+
+            @include sp {
+                top: $unit*2;
+                right: $unit*2;
+            }
+
+            span {
+                width: 80%;
+                height: 2px;
+                background-color: #fff;
+                display: block;
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                margin: auto;
+
+                &::after {
+                    display: block;
+                    content: "";
+                    width: 100%;
+                    height: 2px;
+                    background-color: #fff;
+                    position: absolute;
+                    top: 30px;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    margin: auto;
+                }
+
+                &::before {
+                    display: block;
+                    content: "";
+                    width: 100%;
+                    height: 2px;
+                    background-color: #fff;
+                    position: absolute;
+                    top: 0;
+                    bottom: 30px;
+                    left: 0;
+                    right: 0;
+                    margin: auto;
+                }
+            }
+        }
+
+        
+        #ham-btn:hover>span,
+        #ham-btn:hover>span::after,
+        #ham-btn:hover>span::before {
+            background-color: magenta;
+        }
+    }
+
+    .line-work {
+        .line-work-txt {
+            width: 100%;
+            height: 20vh;
+            font-weight: bold;
+            font-size: 20vh;
+            white-space: nowrap;
+            margin-top: $unit*3;
+            /* 自動改行なし */
+            line-height: 20vh;
+            text-indent: 1em;
+            /* 画面中央寄りから出発するための余白 */
+            animation: txt-anime 20s 1s linear infinite;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 700;
+            -webkit-text-stroke: 2px #333;
+            color: transparent;
+            z-index: 1000;
+            overflow: hidden;
+        }
+    }
+
+    @keyframes txt-anime {
+        0% {
+            text-indent: 1em;
+        }
+
+        100% {
+            text-indent: -15.7em;
+        }
+
+        /* 文字数＋2em */
+    }
+
+    .site-wrap {
+        max-width: 1600px;
+        background-color: #fff;
+        margin: 50px auto 0;
+        z-index: 100;
+
+
+        .site-container {
+            margin-left: 2.5%;
+            margin-right: 2.5%;
+            width: 95%;
+            height: auto;
+            margin-bottom: $unit*5;
+
+            main {
+                width: 100%;
+
+                .works-list {
+                    display: grid;
+                    max-width: 1600px;
+                    gap: $unit*6;
+                    grid-template-columns: repeat(3, 1fr);
+                    grid-auto-rows: minmax(100px, auto);
+
+                    @include lsp {
+                        display: grid;
+                        gap: $unit*3 !important;
+                        grid-template-columns: repeat(2, 1fr) !important;
+                    }
+
+                    @include sp {
+                        gap: $unit*2 !important;
+
+                        grid-template-columns: repeat(1, 1fr) !important;
+
+                    }
+
+                    .works-list-element {
+                        display: block;
+                        width: 100%;
+                        height: auto;
+a{color: #111;}
+                        .hov-img {
+                            max-width: 100%;
+                            object-fit: cover;
+                            height: auto;
+                            cursor: none;
+                            margin-bottom: $unit*2;
+                            overflow: hidden;
+
+                            img {
+                                transition: ease-out 0.4s transform;
+
+                                &:hover {
+                                    transform: scale(1.1);
+                                }
+                            }
+                        }
+
+                        .works-list-name {
+                            font-size: $unit*2; //16
+                            font-weight: bold;
+                            line-height: 1.5;
+                            margin-bottom: $unit*1;
+                        }
+                    }
+                }
+            }
+        }
+
+        .foot {
+            background: #F5F5F5;
+            padding-top: $unit*20;
+            padding-bottom: $unit*15;
+            text-align: center;
+            position: relative;
+            @include sp{
+              padding-top: 30vw;
+              padding-bottom: 25vw;
+            }
+              h1{
+                width: 171px;
+                height: 25.5px;
+                mix-blend-mode: difference;
+    text-align: center;
+    margin: 0 auto 80px;
+@include sp{
+    margin: 0 auto 21vw;
+  }
+    @include sp {
+      width: 45vw;
+      height: 6.8vw;
+    }
+    img{
+    color: #111;
+    }
+              }
+            }
+        }
+    }
