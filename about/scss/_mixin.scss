@@ -3,8 +3,8 @@ $point-spc: 1200px;
 $point-tablet: 959px;
 $point-lsp: 767px;
 $point-sp: 575px;
+$back-c: #f5f5f5;
 $unit: 8px;
-
 @mixin spc {
   @media (max-width:$point-spc) {
     @content;

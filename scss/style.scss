@@ -113,7 +113,70 @@ body {
         #ham-btn:hover>span::before {
             background-color: magenta;
         }
+    
+
+    /* g-nav部分 */
+#g-nav{
+    display: none;
+    z-index: 10;
+    width: 100%;
+    height: 100vh;
+    background-color:$back-c;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translate(0, 0);
+    /* transform: translate(100%, 0);
+transition: 0.3s; */
+    text-align: center;
+.g-nav-inner {
+    padding-top: 10vw;
+    @include tablet{
+        padding-top: 20vw;
     }
+    @include sp{
+        padding-top: 25vw;        
+    }
+
+        li {
+            padding: 20px 0;
+            font-weight: bold;
+
+        }
+    }
+
+.g-nav-list {
+    a {
+        color: #111;
+        font-size: 5.5vw;
+        position: relative;
+        &:hover{ color:#888;}
+        &::after{
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 0;
+            height: 5px;
+            background: #888;
+            transition: width 0.3s;
+            
+            @include lsp{
+                height: 3px;
+            }
+            @include sp{
+                height: 2px;
+            }
+        }
+        &:hover::after {
+            width: 100%;
+        }
+    }
+
+}
+}
+}
+
 
     .line-work {
         .line-work-txt {
@@ -224,7 +287,7 @@ body {
         }
 
         .foot {
-            background: #F5F5F5;
+            background: $back-c;
             padding-top: $unit*20;
             padding-bottom: $unit*15;
             text-align: center;
