@@ -1,0 +1,39 @@
+.foot {
+    background: $back-c;
+    padding-top: $unit*20;
+    padding-bottom: $unit*15;
+    text-align: center;
+    position: relative;
+    @include lsp {
+        padding-top: 25vw;
+        padding-bottom: 20vw;
+    }
+
+    @include sp {
+        padding-top: 30vw;
+        padding-bottom: 25vw;
+    }
+
+    h1 {
+        width: 171px;
+        height: 25.5px;
+        mix-blend-mode: difference;
+        text-align: center;
+        margin: 0 auto 80px;
+
+        @include lsp{
+            width: 35vw;
+    height: 4.5vw;
+    margin: 0 auto 15vw;
+        }
+        @include sp {
+            width: 45vw;
+            height: 6.8vw;
+            margin: 0 auto 21vw;
+        }
+
+        img {
+            color: #111;
+        }
+    }
+}

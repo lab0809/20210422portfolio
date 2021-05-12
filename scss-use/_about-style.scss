@@ -1,0 +1,50 @@
+body {
+    font-family: YakuHanJP, YuGothic, "Yu Gothic Medium", "Yu Gothic", -apple-system, BlinkMacSystemFont, Roboto, "Gill Sans", "Gill Sans MT", "Segoe UI", "Helvetica Neue", HelveticaNeue, Verdana, Meiryo, sans-serif;
+  }
+  
+  .about-conteiner {
+    max-width: 1600px;
+    background-color: #fff;
+    margin: 50px auto 0;
+    .about-section1{
+        margin-left: 10%;
+        max-width: 900px;
+        @include tablet{
+            margin-right: 10%;
+        }
+        @include sp{
+        margin: 0 5%;
+        }
+    .about-main{
+        margin-bottom: $unit*7.5;
+        h1{
+            margin-bottom: $unit*5;
+        }
+    }
+    .about-h1-text{
+        margin-bottom: $unit*7.5;
+    p{
+        margin-bottom: $unit*3;
+    }
+    }
+    .about-sub{
+        margin-bottom: $unit*7.5;
+        h3{
+            margin-bottom: $unit*3;
+        }
+    p{
+        margin-bottom: $unit*3;
+    }
+    }
+}
+  }
+
+
+  .career{
+
+    .career-wrap{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+  }
