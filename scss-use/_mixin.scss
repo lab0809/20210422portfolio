@@ -1,0 +1,40 @@
+//PCファースト
+$point-spc: 1200px;
+$point-tablet: 959px;
+$point-lsp: 767px;
+$point-sp: 575px;
+$unit: 8px;
+$back-c: #f5f5f5;
+@mixin spc {
+  @media (max-width:$point-spc) {
+    @content;
+  }
+}
+@mixin tablet {
+  @media (max-width:$point-tablet) {
+    @content;
+  }
+}
+@mixin lsp {
+  @media (max-width:$point-lsp) {
+    @content;
+  }
+}
+@mixin sp {
+  @media (max-width:$point-sp) {
+    @content;
+  }
+}
+
+
+  body{
+    @include tablet {
+
+    }
+  }
+
+  body{
+    @include sp {
+
+    }
+  }
